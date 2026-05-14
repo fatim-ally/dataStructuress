@@ -1,0 +1,26 @@
+main1: linear search normal
+main2: binary search normal
+main3: linear search duplicates
+main4: binary search duplicates
+main5: binary search duplicates(practiced again)
+main6: bubble sort
+main7: selection sort
+main8: insertion using memory,display,delete
+main8_1: insertion using memory practice 
+main9: circular linked list
+main10: double linked list
+main11: static stack
+main12: dynamic stack
+main13: CourseList and each course has its own student list.
+main14: queue 
+main15: circular queue
+main16: circular queue by static memory,dequeue function and serach function
+main17: quick sort
+main18: insertion in binary tree(display in post,pre and infix)
+main19: Linked list: display using recursion, forward display and reverse display 
+main20: open hashing 
+main23: heap and heap sort
+main24 : adjacency matrix 
+main25 : double hashing
+main26 : linear hashing 
+main27 : make graph from adjacency list
